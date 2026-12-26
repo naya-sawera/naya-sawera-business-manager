@@ -1,22 +1,22 @@
 {
-  "name": "Naya Sawera Halla Business Manager",
-  "short_name": "Naya Sawera",
-  "description": "V5.5 Ultimate Business Suite · Cloud business manager for Naya Sawera Halla",
+  "id": "./",
+  "name": "ZaraiDesk — Agriculture Shop Management",
+  "short_name": "ZaraiDesk",
+  "description": "Agriculture shop management for inventory, sales, customers and business records.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#07100b",
-  "theme_color": "#07100b",
+  "background_color": "#07110d",
+  "theme_color": "#06351f",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "zaraidesk-icon-v126-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "zaraidesk-icon-v126-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
